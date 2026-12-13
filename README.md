@@ -1,6 +1,6 @@
-# Human Touch · Claude Copywriting Skills
+# Human Touch · Claude Copywriting Skills and Agents
 
-Write copy that sounds like a person with Claude copywriting skills for brand voice, messaging, landing pages and removing AI slop.
+Write copy that sounds like a person with Claude copywriting skills and agents for brand voice, messaging, landing pages and removing AI slop.
 
 Work in progress. Not ready to install yet.
 

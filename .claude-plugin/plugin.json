@@ -1,6 +1,6 @@
 {
   "name": "human-touch-copywriting",
-  "description": "Write copy that sounds like a person with Claude copywriting skills for brand voice, messaging, landing pages and removing AI slop.",
+  "description": "Write copy that sounds like a person with Claude copywriting skills and agents for brand voice, messaging, landing pages and removing AI slop.",
   "version": "0.1.0",
   "author": {
     "name": "Ali Sheikh",
