@@ -1,0 +1,18 @@
+{
+  "skill_name": "brand-voice",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build a voice profile from these two things I wrote. 1) Email to clients: \"From 6 April the rate moves to 25 percent. File by the 31st. That is the whole job. Call Priya or me if the letter confuses you (it confuses everyone).\" 2) LinkedIn post: \"Nobody enjoys this form. We fill it in anyway. Most of our clients save between 3 and 5 hours a month once the receipts stop living in a shoebox.\"",
+      "expected_output": "A voice profile marked low confidence from two samples, each habit backed by a short quote, a never list drawn from the samples, test lines and a request to confirm.",
+      "assertions": [
+        "Marks the profile as low confidence or says two samples are too few for a firm profile",
+        "Backs the habits with short quotes taken from the two samples",
+        "Records concrete habits such as short flat sentences, numbers or dates, brackets or dry humour, instead of only adjectives like professional or friendly",
+        "Does not put exclamation marks, hype words or invented traits into the profile",
+        "Asks the person to confirm or edit the profile before it is used"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "skill_name": "copy-editing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Edit this for our services page, keep my voice: \"At Harbour Ledger, we are passionate about providing best-in-class bookkeeping solutions that are utilized by many businesses. Our team of experts leverages cutting edge technology in order to ensure that your books are always accurate. We guarantee you will never pay a penalty again.\"",
+      "expected_output": "An edited version that is shorter and plainer, a table of changes with reasons, the guarantee flagged and the vague claims marked as needing proof.",
+      "assertions": [
+        "Returns an edited draft that is shorter and uses plain words in place of utilized, leverages or solutions",
+        "Shows what changed with a reason for each change",
+        "Flags the guarantee of never paying a penalty as a risk for a person to check rather than keeping or deleting it silently",
+        "Flags many businesses or best in class as needing a number or proof, without inventing one",
+        "Does not add new facts or statistics"
+      ],
+      "files": []
+    }
+  ]
+}

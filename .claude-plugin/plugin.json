@@ -1,12 +1,31 @@
 {
   "name": "human-touch-copywriting",
-  "description": "Write copy that sounds like a person with Claude copywriting skills and agents for brand voice, messaging, landing pages and removing AI slop.",
-  "version": "0.1.0",
+  "description": "Claude copywriting skills and agents that make AI writing sound like a person. Build a brand voice profile from your own writing, plan your messaging, write website and landing page copy, humanize AI text, remove AI slop and check every draft before it ships. Install once and ask Claude Code in plain words.",
+  "version": "0.2.0",
   "author": {
     "name": "Ali Sheikh",
     "url": "https://rankarrow.com"
   },
   "homepage": "https://github.com/threadali/human-touch-copywriting-claude-skills",
   "repository": "https://github.com/threadali/human-touch-copywriting-claude-skills",
-  "license": "MIT"
+  "license": "MIT",
+  "keywords": [
+    "copywriting",
+    "claude skills",
+    "humanizer",
+    "humanize ai text",
+    "ai slop",
+    "ai writing",
+    "brand voice",
+    "tone of voice",
+    "messaging",
+    "value proposition",
+    "landing page copy",
+    "website copy",
+    "headlines",
+    "copy editing",
+    "voice of customer",
+    "content marketing",
+    "copywriting agent"
+  ]
 }

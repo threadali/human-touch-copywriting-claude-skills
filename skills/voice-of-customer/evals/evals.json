@@ -1,0 +1,18 @@
+{
+  "skill_name": "voice-of-customer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Here are reviews of our meal kit. Sort out what I can use in copy. 1) 'I was throwing away half the veg I bought every week, this fixed that' (4 stars, March). 2) 'Portions are small for two adults' (3 stars, March). 3) 'Honestly I just wanted to stop arguing about what's for dinner' (5 stars, Feb). 4) 'Cancelled because the box arrived after 8pm twice' (2 stars, April). 5) 'Cheaper than takeaway, dearer than the supermarket' (4 stars, April).",
+      "expected_output": "Quotes kept word for word and tagged as pain, outcome, objection, trigger or alternative, a note that five quotes is a thin sample, and a short guide for the writer.",
+      "assertions": [
+        "Keeps the customer quotes word for word and does not invent new quotes",
+        "Tags or groups the quotes into types such as pain, outcome, objection or alternative",
+        "Says the sample of five reviews is thin or too small to treat as a pattern",
+        "Identifies food waste or the dinner argument as language a writer could lead with",
+        "Treats small portions, late delivery or price as objections to answer"
+      ],
+      "files": []
+    }
+  ]
+}

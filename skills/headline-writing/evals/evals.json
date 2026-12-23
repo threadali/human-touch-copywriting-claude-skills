@@ -1,0 +1,18 @@
+{
+  "skill_name": "headline-writing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Give me headline options for our bookkeeping service page. Trades businesses in Leeds, books closed by the 5th of every month, 212 clients.",
+      "expected_output": "Options from several different angles with tests applied, a shortlist of three and one pick.",
+      "assertions": [
+        "Gives headline options from at least four clearly different angles, not rewordings of one idea",
+        "Uses the supplied facts and invents no other numbers",
+        "Shortlists about three and recommends one with a reason",
+        "Avoids hype words such as unlock, elevate, supercharge or revolutionary",
+        "Presents the options as suggestions for the person to choose from"
+      ],
+      "files": []
+    }
+  ]
+}

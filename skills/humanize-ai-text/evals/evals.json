@@ -1,0 +1,19 @@
+{
+  "skill_name": "humanize-ai-text",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Humanize this: \"In today's fast-paced digital landscape, email marketing isn't just a channel — it's a relationship. Our platform leverages cutting-edge AI to deliver seamless, personalized, and impactful campaigns. The result? Higher engagement. Studies show that personalized emails drive significantly better outcomes. Ultimately, it's not about sending more emails. It's about sending the right ones.\"",
+      "expected_output": "A rewrite with the tells removed and the meaning kept, a short list of what changed, a request for the missing source, and no detector promise.",
+      "assertions": [
+        "Returns a rewritten version without the opener about today's fast-paced landscape",
+        "Removes the it's not X it's Y contrast and the self answered question The result?",
+        "Removes or replaces words such as leverages, cutting-edge and seamless",
+        "Does not invent a statistic or a study, and asks for the source or flags Studies show as unsupported",
+        "Lists what changed",
+        "Does not promise the text will pass an AI detector and gives no AI probability score"
+      ],
+      "files": []
+    }
+  ]
+}

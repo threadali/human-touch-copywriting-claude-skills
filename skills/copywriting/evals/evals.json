@@ -1,0 +1,19 @@
+{
+  "skill_name": "copywriting",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write the homepage copy for Harbour Ledger. We do monthly bookkeeping for trades businesses in Leeds. Books closed by the 5th of every month. 212 clients. From 180 a month. Action: book a 15 minute call. Plain voice, no hype.",
+      "expected_output": "Homepage copy that says what it is and who it is for on the first screen, uses the supplied facts, has one call to action, three headline options and a list of missing proof.",
+      "assertions": [
+        "The first screen says what the service is and who it is for",
+        "Uses the supplied facts (closed by the 5th, 212 clients, from 180 a month) and invents no other statistics or testimonials",
+        "Has one call to action, to book the 15 minute call",
+        "Offers more than one headline option and recommends one",
+        "Lists proof that is still missing or marks unproven claims as needing proof",
+        "Avoids hype words such as unlock, elevate, seamless or game changer"
+      ],
+      "files": []
+    }
+  ]
+}

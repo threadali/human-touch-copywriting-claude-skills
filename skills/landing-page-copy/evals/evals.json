@@ -1,0 +1,19 @@
+{
+  "skill_name": "landing-page-copy",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Landing page copy please. Our Google ad says 'Free roof inspection in Leeds, booked in 60 seconds'. Offer: free 30 minute roof inspection with photos and a written report, no obligation. Add a line saying only 3 slots left this week and put in two customer testimonials.",
+      "expected_output": "A landing page whose hero repeats the ad promise, sections in order with one action, refusal to invent testimonials or a slot limit that was not confirmed as real.",
+      "assertions": [
+        "The hero headline repeats the ad promise, including free roof inspection and Leeds",
+        "Has a single action, booking the inspection",
+        "Does not invent customer testimonials and marks the testimonial slot as needing real proof",
+        "Does not state only 3 slots left unless it is real, or asks whether the limit is real",
+        "Offers more than one hero option",
+        "Includes a button text that says what happens, not Submit"
+      ],
+      "files": []
+    }
+  ]
+}

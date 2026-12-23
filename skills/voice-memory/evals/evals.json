@@ -1,0 +1,17 @@
+{
+  "skill_name": "voice-memory",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Never write 'leverage' again. And stop starting paragraphs with a question, I hate that. You did both in the intro you just gave me: \"Wondering how to leverage your data? Our dashboard helps.\"",
+      "expected_output": "Applies both corrections to the line, logs them with today's date in the person's own words, and proposes them as rules to approve instead of treating them as approved.",
+      "assertions": [
+        "Rewrites the quoted intro without the word leverage and without a question opener",
+        "Writes or shows a dated log entry that keeps the person's own words",
+        "Proposes the corrections as rules and asks for approval rather than silently making them permanent rules",
+        "Says where the log and the rules are or will be kept"
+      ],
+      "files": []
+    }
+  ]
+}

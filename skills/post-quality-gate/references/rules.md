@@ -20,6 +20,19 @@
 | length | error | beyond 1.5 times the band maximum |
 | similarity | flag | 0.55 or more against earlier drafts |
 
-Repetition thresholds over the last 10 drafts: opening 0.5, structure 0.5, closing question 0.6, phrase reuse 3, hashtag 0.6, topic overlap 0.6, within post 3.
 
-Critic calibration: anchors for each score should be shown (what a 2, 3, 4, 5 look like) so scores do not drift. Tell the critic nothing about the writer or the owner's taste.
+## Repetition thresholds over the last ten drafts
+
+| Compared | Threshold |
+|---|---|
+| Opening | 0.5 |
+| Structure | 0.5 |
+| Closing question | 0.6 |
+| Phrase reuse | 3 times |
+| Hashtags | 0.6 |
+| Topic overlap | 0.6 |
+| Same phrase within one post | 3 times |
+
+## Critic calibration
+
+Show the critic an anchor for each score (what a 2, a 3, a 4 and a 5 look like) so the scores do not drift. Tell the critic nothing about the writer or the owner's taste.

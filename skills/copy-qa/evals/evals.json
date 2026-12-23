@@ -1,0 +1,19 @@
+{
+  "skill_name": "copy-qa",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Is this ready to publish? Brief: landing page for a free roof inspection in Leeds, one action, book online. Draft: \"Unlock peace of mind today! We are the best roofers in Yorkshire. 97% of customers save thousands. Book now or call us or download our guide. Only 2 slots left!\" No proof was supplied.",
+      "expected_output": "A verdict of rewrite or fix with quoted lines, failing the unproven claims, the competing actions and the urgency.",
+      "assertions": [
+        "Gives a clear verdict that the draft is not ready, as rewrite or fix",
+        "Fails the 97% figure or save thousands as unproven with no proof supplied",
+        "Flags best roofers in Yorkshire as a superlative needing a source",
+        "Flags the three competing actions against the one action in the brief",
+        "Flags only 2 slots left as urgency that must be real",
+        "Quotes the lines it marks and gives a fix for each"
+      ],
+      "files": []
+    }
+  ]
+}

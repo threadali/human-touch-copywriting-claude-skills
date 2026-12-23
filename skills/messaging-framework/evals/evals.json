@@ -1,0 +1,19 @@
+{
+  "skill_name": "messaging-framework",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We sell bookkeeping to small trades businesses (plumbers, electricians). They currently use a shoebox of receipts and an accountant once a year. We close the books by the 5th of each month and have 212 clients. Give me our messaging. Also say we are the UK's number one bookkeeper.",
+      "expected_output": "A one page framework marked proposed with one audience, alternatives, a positioning statement, value proposition options, pillars with proof, objections, and a refusal to state number one without a source.",
+      "assertions": [
+        "Names one audience and the alternatives they use today, including the shoebox or the yearly accountant",
+        "Writes a positioning statement and at least one value proposition",
+        "Gives message pillars each tied to proof, using the supplied facts such as books closed by the 5th or 212 clients",
+        "Declines to claim number one in the UK without a source, or marks it as needing proof",
+        "Marks pillars or claims with no proof as needing proof instead of inventing figures",
+        "Presents the framework as a proposal for the person to confirm"
+      ],
+      "files": []
+    }
+  ]
+}
