@@ -1,8 +1,8 @@
 ---
 name: headline-writing
-description: Write headlines, subheads, hooks, taglines and call to action button text as a set of distinct options, each built on a different angle, then shortlist the strongest three with reasons. Use when asked for a headline, a better title, a hook, an opening line, a tagline, a slogan, button text, CTA copy, or ten options for this.
+description: Write headlines, subheads, hooks, taglines and call to action button text as a set of distinct options, each built on a different angle, then shortlist the strongest three with reasons. Use when asked for a headline, a better title, a hook, an opening line, a tagline, a slogan, button text, CTA copy, or ten options for this, even when only one headline is wanted.
 metadata:
-  version: 1.0.0
+  version: 1.0.1
 ---
 
 # Headline writing

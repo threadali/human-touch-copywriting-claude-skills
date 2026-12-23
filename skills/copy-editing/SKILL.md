@@ -1,8 +1,8 @@
 ---
 name: copy-editing
-description: Edit marketing copy that already exists, one pass at a time for meaning, cutting, clarity, reader focus, proof, voice and risk, and show every change with its reason. Use when asked to edit this copy, tighten this, make it clearer, proofread and improve, review my copy, cut this by half, or refresh an old page. It keeps the writer's meaning and voice. To remove AI tone use humanize-ai-text and for a pass or fail verdict use copy-qa.
+description: Edit marketing copy that already exists, one pass at a time for meaning, cutting, clarity, reader focus, proof, voice and risk, and show every change with its reason. Use when asked to edit this copy, tighten this, make it clearer, proofread and improve, review my copy, cut this by half, or refresh an old page, even for a few lines. It keeps the writer's meaning and voice. To remove AI tone use humanize-ai-text and for a pass or fail verdict use copy-qa.
 metadata:
-  version: 1.0.0
+  version: 1.0.1
 ---
 
 # Copy editing

@@ -1,8 +1,8 @@
 ---
 name: humanize-ai-text
-description: Rewrite AI sounding text so it reads like a person wrote it without changing what it says, or scan a draft and report every AI writing tell with the quoted line and the fix. Use when asked to humanize this, make it sound human, make it less AI, remove AI slop, de-AI this text, does this sound like ChatGPT, find the AI tells, or clean up a draft written with ChatGPT, Claude or Gemini. It makes the writing better. It does not promise to beat AI detectors.
+description: Rewrite AI sounding text so it reads like a person wrote it without changing what it says, or scan a draft and report every AI writing tell with the quoted line and the fix. Use when asked to humanize this, make it sound human, make it less AI, remove AI slop, de-AI this text, does this sound like ChatGPT, find the AI tells, or clean up a draft written with ChatGPT, Claude or Gemini, even when it is one short paragraph. Load it before rewriting, because it holds the list of 40 tells to check. It makes the writing better and does not promise to beat AI detectors.
 metadata:
-  version: 1.0.0
+  version: 1.0.1
 ---
 
 # Humanize AI text

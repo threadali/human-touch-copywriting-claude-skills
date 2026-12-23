@@ -94,7 +94,28 @@ Talk to `creative-director`. It restates your brief, plans the job and hands par
 
 ## A worked example
 
-EXAMPLE_PLACEHOLDER
+One request in a fresh Claude Code session with this plugin loaded and no other setup.
+
+```
+Humanize this paragraph for the home page of a small email tool. Keep the meaning.
+
+"In today's fast-paced digital landscape, email marketing isn't just a channel — it's a relationship. Our platform leverages cutting-edge AI to deliver seamless, personalized, and impactful campaigns that truly resonate. The result? Higher engagement. Studies show that personalized emails drive significantly better outcomes. Whether you're a startup, a growing business, or an enterprise, we empower you to unlock your full potential. Ultimately, it's not about sending more emails. It's about sending the right ones."
+```
+
+Claude loaded `humanize-ai-text` and returned this rewrite. Nothing was edited afterwards.
+
+> Email marketing works best when your readers feel you know them. [Product] uses AI to tailor each campaign to the people receiving it, so more of them open and click. Research shows that personalized emails do better than generic ones [add source]. That holds for a new startup, a growing business or a large company. Send fewer emails, and make them the ones people want to read.
+
+Four of the seven rows from its list of changes.
+
+| Before | After | Why |
+|---|---|---|
+| "isn't just a channel — it's a relationship" | "works best when your readers feel you know them" | Says the point directly instead of setting up a contrast |
+| "leverages cutting-edge AI to deliver seamless, personalized, and impactful campaigns that truly resonate" | "uses AI to tailor each campaign to the people receiving it" | Stock AI words and a habitual list of three |
+| "The result? Higher engagement." | "so more of them open and click" | Removes the question-and-reveal and names what engagement means |
+| "Ultimately, it's not about… It's about…" | "Send fewer emails, and make them the ones people want to read." | Same meaning without the "not X, it's Y" closing line |
+
+It also listed what it needed from the writer. A source for the research claim, the product name, and a question about whether large companies are really the customer. The full output is in [docs/examples/humanize-a-paragraph.md](docs/examples/humanize-a-paragraph.md). The email tool is made up for the example.
 
 ## How it behaves
 
